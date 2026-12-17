@@ -1,0 +1,12 @@
+/* Вынесенные из delivery.html стили. Визуальные значения исходной верстки сохранены. */
+body .delivery-inline-001 { font-size:var(--fs-display); }
+body .delivery-inline-002 { margin-bottom:2rem; }
+body .delivery-inline-003 { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.6rem; }
+body .delivery-inline-004 { font-family:var(--font-display); font-size:1.7rem; letter-spacing:0.04em; text-transform:uppercase; }
+body .delivery-inline-005 { font-size:0.74rem; letter-spacing:0.14em; color:#8B7770; }
+body .delivery-inline-006 { font-size:1.3rem; }
+body .delivery-inline-007 { color:#5B4849; }
+body .delivery-inline-008 { font-size:2.1rem; margin-bottom:0.4rem; }
+body .delivery-inline-009 { font-size:0.86rem; margin:0 0 1.2rem; }
+body .delivery-inline-010 { display:none; background:rgba(185,212,206,0.34); border-left-color:var(--deep-sea); }
+body .delivery-inline-011 { width:100%; }
