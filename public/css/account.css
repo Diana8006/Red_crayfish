@@ -1,0 +1,43 @@
+/* Вынесенные из account.html стили. Визуальные значения исходной верстки сохранены. */
+body .account-inline-001 { font-size:var(--fs-display); margin-bottom:1.6rem; }
+body .account-inline-002 { align-items:start; }
+body .account-inline-003 { font-size:2rem; margin-bottom:0.6rem; }
+body .account-inline-004 { font-size:2rem; margin-bottom:0.6rem; }
+body .account-inline-005 { display:none; }
+body .account-inline-006 { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:2rem; }
+body .account-inline-007 { margin-bottom:0.45rem; }
+body .account-inline-008 { margin:0; font-size:1.7rem; color:var(--deep-sea); }
+body .account-inline-009 { font-size:0.88rem; color:var(--ink-muted); }
+body .account-inline-010 { display:flex; flex-wrap:wrap; gap:0.65rem; }
+body .account-inline-011 { display:none; }
+body .account-inline-012 { align-items:start; }
+body .account-inline-013 { font-size:1.85rem; margin-bottom:1rem; }
+body .account-inline-014 { font-size:1.85rem; margin-bottom:1rem; }
+
+
+/* История изменения статуса заказа в личном кабинете */
+.order-history {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(92, 63, 54, .22);
+}
+.order-history summary {
+  color: var(--red, #b52b2e);
+  cursor: pointer;
+  font-weight: 700;
+}
+.order-history ol {
+  display: grid;
+  gap: 9px;
+  margin: 12px 0 0;
+  padding-left: 20px;
+}
+.order-history li {
+  padding-left: 3px;
+}
+.order-history li span,
+.order-history li small {
+  display: block;
+  color: var(--muted, #777);
+  font-size: .88em;
+}
