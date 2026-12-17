@@ -1,0 +1,15 @@
+/* Вынесенные из admin.html стили. Визуальные значения исходной верстки сохранены. */
+body .admin-inline-001 { font-size:var(--fs-display); margin-bottom:1.5rem; }
+body .admin-inline-002 { display:none; max-width:640px; }
+body .admin-inline-003 { margin:0 0 0.6rem; color:var(--accent-red); }
+body .admin-inline-004 { margin:0 0 1.2rem; color:var(--ink-muted); }
+body .admin-inline-005 { display:none; }
+body .admin-inline-006 { display:none; }
+body .admin-inline-007 { margin-top:0; color:var(--ink-muted); font-size:0.88rem; }
+body .admin-inline-008 { display:none; }
+body .admin-inline-009 { display:none; }
+body .admin-inline-010 { display:flex; justify-content:space-between; align-items:center; margin-bottom:1.1rem; }
+body .admin-inline-011 { margin:0; font-family:var(--font-display); font-size:2rem; color:var(--deep-sea); }
+body .admin-inline-012 { background:rgba(25,60,66,0.1); color:var(--deep-sea); }
+body .admin-inline-013 { display:flex; gap:1.5rem; flex-wrap:wrap; font-size:0.9rem; font-weight:600; }
+body .admin-inline-014 { width:100%; }
