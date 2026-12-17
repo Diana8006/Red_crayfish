@@ -1,0 +1,14 @@
+/* Вынесенные из about.html стили. Визуальные значения исходной верстки сохранены. */
+body .about-inline-001 { align-items:start; }
+body .about-inline-002 { font-size:var(--fs-display); }
+body .about-inline-003 { margin-bottom:1.1rem; }
+body .about-inline-004 { color:var(--ink-muted); }
+body .about-inline-005 { margin-top:1.5rem; display:flex; flex-wrap:wrap; gap:0.85rem; }
+body .about-inline-006 { display:flex; justify-content:center; align-items:center; flex-direction:column; }
+body .about-inline-007 { width:min(340px, 85%); filter:drop-shadow(0 16px 24px rgba(25,60,66,0.14)); }
+body .about-inline-008 { margin-top:0.5rem; transform:rotate(-2deg); }
+body .about-inline-009 { margin-top:3rem; }
+body .about-inline-010 { margin:0; }
+body .about-inline-011 { margin:0; }
+body .about-inline-012 { margin:0; }
+body .about-inline-013 { margin-top:2.5rem; }
