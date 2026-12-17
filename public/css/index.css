@@ -1,0 +1,16 @@
+/* Вынесенные из index.html стили. Визуальные значения исходной верстки сохранены. */
+body .index-inline-001 { color:var(--sea-mist); }
+body .index-inline-002 { margin-top:2rem; display:flex; flex-wrap:wrap; gap:0.85rem; }
+body .index-inline-003 { margin-bottom:1.2rem; }
+body .index-inline-004 { transform:rotate(-2deg); }
+body .index-inline-005 { padding-top:0; }
+body .index-inline-006 { margin-bottom:1.2rem; }
+body .index-inline-007 { margin:0; }
+body .index-inline-008 { margin:0; }
+body .index-inline-009 { margin:0; }
+body .index-inline-010 { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1.5rem; margin-top:3rem; }
+body .index-inline-011 { color:var(--sea-mist); }
+body .index-inline-012 { color:var(--bg-paper); }
+body .index-inline-013 { margin:0.55rem 0 0; color:rgba(246,241,232,0.82); max-width:54ch; }
+body .index-inline-014 { display:flex; align-items:center; gap:1rem; }
+body .index-inline-015 { width:68px; opacity:0.72; }
