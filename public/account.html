@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>РЕД РАКИ</title>
+<meta content="Войдите или создайте аккаунт, чтобы оформить заказ, сохранить адрес и смотреть историю покупок." name="description"/>
+<link href="images/logo.png" rel="icon" type="image/png"/>
+<link href="css/reset.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/account.css" rel="stylesheet"/>
+</head>
+<body data-page="account">
+<header id="site-header"></header>
+<main>
+<section class="section">
+<div class="container">
+<div class="eyebrow">Заказы и личные данные</div>
+<h1 class="section-title account-inline-001">
+<span class="brush-word">Личный кабинет<svg aria-hidden="true" class="brush-svg" preserveaspectratio="none" viewbox="0 0 220 18"><path class="draw-stroke" d="M3 12 C48 4, 112 16, 168 7 C192 4, 209 8, 217 6" fill="none" stroke="#C92826" stroke-linecap="round" stroke-width="4.2"></path></svg></span>
+</h1>
+<div class="editorial-split account-inline-002" id="auth-view">
+<div class="surface-panel">
+<h2 class="section-title account-inline-003">Войти в аккаунт</h2>
+<form class="form-stack" id="login-form">
+<div class="field-group">
+<label class="field-label" for="login-email">Электронная почта</label>
+<input autocomplete="email" class="input-field" id="login-email" maxlength="160" required="" type="email"/>
+</div>
+<div class="field-group">
+<label class="field-label" for="login-pass">Пароль</label>
+<input autocomplete="current-password" class="input-field" id="login-pass" maxlength="128" required="" type="password"/>
+</div>
+<button class="btn btn-red" type="submit">Войти →</button>
+</form>
+</div>
+<div class="surface-panel">
+<h2 class="section-title account-inline-004">Регистрация</h2>
+<form class="form-stack" id="register-form">
+<div class="field-group">
+<label class="field-label" for="reg-name">Имя и фамилия</label>
+<input autocomplete="name" class="input-field" id="reg-name" maxlength="80" minlength="2" required="" type="text"/>
+</div>
+<div class="form-grid-2">
+<div class="field-group">
+<label class="field-label" for="reg-email">Электронная почта</label>
+<input autocomplete="email" class="input-field" id="reg-email" maxlength="160" required="" type="email"/>
+</div>
+<div class="field-group">
+<label class="field-label" for="reg-phone">Телефон</label>
+<input autocomplete="tel" class="input-field" id="reg-phone" inputmode="tel" maxlength="20" required="" type="tel"/>
+</div>
+</div>
+<div class="field-group">
+<label class="field-label" for="reg-zone">Округ или район доставки</label>
+<select class="select-field" id="reg-zone"></select>
+</div>
+<div class="field-group">
+<label class="field-label" for="reg-address">Адрес доставки</label>
+<input class="input-field" id="reg-address" type="text"/>
+</div>
+<div class="field-group">
+<label class="field-label" for="reg-pass">Пароль (не менее 8 символов)</label>
+<input autocomplete="new-password" class="input-field" id="reg-pass" maxlength="128" minlength="8" required="" type="password"/>
+</div>
+<button class="btn btn-sea" type="submit">Создать аккаунт</button>
+</form>
+</div>
+</div>
+<div class="account-inline-005" id="profile-view">
+<div class="surface-panel account-inline-006">
+<div>
+<span class="pill-tag account-inline-007" id="prof-role"></span>
+<h2 class="account-inline-008" id="prof-title"></h2>
+<div class="account-inline-009" id="prof-email"></div>
+</div>
+<div class="account-inline-010">
+<a class="btn btn-red account-inline-011" href="admin.html" id="prof-admin-link">Панель управления →</a>
+<button class="btn btn-ghost" id="logout-btn" type="button">Выйти</button>
+</div>
+</div>
+<div class="editorial-split account-inline-012">
+<div class="surface-panel">
+<h3 class="section-title account-inline-013">Мои данные</h3>
+<form class="form-stack" id="profile-form">
+<div class="field-group">
+<label class="field-label" for="pf-name">Имя</label>
+<input autocomplete="name" class="input-field" id="pf-name" maxlength="80" minlength="2" required="" type="text"/>
+</div>
+<div class="field-group">
+<label class="field-label" for="pf-phone">Телефон</label>
+<input autocomplete="tel" class="input-field" id="pf-phone" inputmode="tel" maxlength="20" required="" type="tel"/>
+</div>
+<div class="field-group">
+<label class="field-label" for="pf-zone">Округ или район доставки</label>
+<select class="select-field" id="pf-zone"></select>
+</div>
+<div class="field-group">
+<label class="field-label" for="pf-address">Адрес доставки</label>
+<input autocomplete="street-address" class="input-field" id="pf-address" maxlength="255" type="text"/>
+</div>
+<button class="btn btn-sea" type="submit">Сохранить изменения</button>
+</form>
+</div>
+<div>
+<h3 class="section-title account-inline-014">История заказов</h3>
+<div id="my-orders-list"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div aria-hidden="true" class="torn-divider">
+<svg preserveaspectratio="none" viewbox="0 0 1440 48">
+<path d="M0,26 L44,16 L96,29 L152,14 L210,27 L270,15 L334,30 L398,16 L464,26 L532,12 L600,28 L668,16 L738,29 L808,14 L878,27 L946,15 L1018,30 L1088,16 L1158,28 L1228,15 L1296,27 L1368,17 L1440,25 L1440,48 L0,48 Z" fill="#0F262B"></path>
+</svg>
+</div>
+<footer id="site-footer"></footer>
+<script src="js/api.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
