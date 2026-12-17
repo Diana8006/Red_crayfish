@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>РЕД РАКИ</title>
+<meta content="Панель администратора раковарни РЕД РАКИ: добавление, редактирование и удаление позиций каталога, управление тарифами доставки Москвы, заказами и пользователями." name="description"/>
+<link href="images/logo.png" rel="icon" type="image/png"/>
+<link href="css/reset.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/admin.css" rel="stylesheet"/>
+</head>
+<body data-page="admin">
+<header id="site-header"></header>
+<main>
+<section class="section">
+<div class="container">
+<div class="eyebrow">Закрытый раздел • Для сотрудников магазина</div>
+<h1 class="section-title admin-inline-001">
+<span class="brush-word">Управление магазином<svg aria-hidden="true" class="brush-svg" preserveaspectratio="none" viewbox="0 0 220 18"><path class="draw-stroke" d="M3 12 C48 4, 112 16, 168 7 C192 4, 209 8, 217 6" fill="none" stroke="#C92826" stroke-linecap="round" stroke-width="4.2"></path></svg></span>
+</h1>
+<div class="surface-panel admin-inline-002" id="admin-denied">
+<h2 class="admin-inline-003">Доступ к разделу закрыт</h2>
+<p class="admin-inline-004">
+            Управлять товарами, заказами и условиями доставки могут только сотрудники с правами <strong>администратора</strong>.
+          </p>
+<a class="btn btn-red" href="account.html">Перейти на страницу входа →</a>
+</div>
+<div class="admin-inline-005" id="admin-panel">
+<div class="catalog-toolbar">
+<div class="filter-tabs">
+<button class="filter-tab active" data-admin-tab="products" type="button">Товары</button>
+<button class="filter-tab" data-admin-tab="zones" type="button">Доставка по Москве</button>
+<button class="filter-tab" data-admin-tab="orders" type="button">Заказы</button>
+<button class="filter-tab" data-admin-tab="users" type="button">Пользователи и роли</button>
+</div>
+<button class="btn btn-red" id="open-add-product" type="button">+ Добавить товар</button>
+</div>
+<div class="admin-tab-pane surface-panel" id="tab-products">
+<div class="table-wrap">
+<table class="data-table">
+<thead>
+<tr><th>ID</th><th>Позиция</th><th>Цена</th><th>Раздел</th><th>Статус</th><th>Действия</th></tr>
+</thead>
+<tbody id="admin-products-tbody"></tbody>
+</table>
+</div>
+</div>
+<div class="admin-tab-pane surface-panel admin-inline-006" id="tab-zones">
+<p class="admin-inline-007">
+              Изменения тарифов отображаются на карте доставки и учитываются при расчете заказа.
+            </p>
+<div class="table-wrap">
+<table class="data-table">
+<thead>
+<tr><th>Округ и районы Москвы</th><th>Цена (₽)</th><th>Бесплатно от (₽)</th><th>Время</th><th></th></tr>
+</thead>
+<tbody id="admin-zones-tbody"></tbody>
+</table>
+</div>
+</div>
+<div class="admin-tab-pane surface-panel admin-inline-008" id="tab-orders">
+<div class="table-wrap">
+<table class="data-table">
+<thead>
+<tr><th>№ / Дата</th><th>Клиент</th><th>Район и адрес</th><th>Сумма</th><th>Оплата</th><th>Статус</th></tr>
+</thead>
+<tbody id="admin-orders-tbody"></tbody>
+</table>
+</div>
+</div>
+<div class="admin-tab-pane surface-panel admin-inline-009" id="tab-users">
+<div class="table-wrap">
+<table class="data-table">
+<thead>
+<tr><th>ID</th><th>Имя</th><th>Email</th><th>Телефон</th><th>Роль доступа</th></tr>
+</thead>
+<tbody id="admin-users-tbody"></tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="modal-overlay" id="product-modal">
+<div class="modal-box">
+<div class="admin-inline-010">
+<h2 class="admin-inline-011" id="pm-heading">Добавить позицию</h2>
+<button class="icon-close admin-inline-012" id="close-pm-btn" type="button">✕</button>
+</div>
+<form class="form-stack" id="product-modal-form">
+<div class="field-group">
+<label class="field-label" for="pm-name">Название товара</label>
+<input class="input-field" id="pm-name" required="" type="text"/>
+</div>
+<div class="form-grid-2">
+<div class="field-group">
+<label class="field-label" for="pm-cat">Категория</label>
+<select class="select-field" id="pm-cat" required="">
+<option value="">Загрузка категорий…</option>
+</select>
+</div>
+<div class="field-group">
+<label class="field-label" for="pm-badge">Подпись на карточке</label>
+<input class="input-field" id="pm-badge" type="text"/>
+</div>
+</div>
+<div class="form-grid-2">
+<div class="field-group">
+<label class="field-label" for="pm-price">Цена (₽)</label>
+<input class="input-field" id="pm-price" min="0.01" step="0.01" required="" type="number"/>
+</div>
+<div class="field-group">
+<label class="field-label" for="pm-unit">Единица измерения</label>
+<select class="select-field" id="pm-unit">
+<option value="кг">кг</option>
+<option value="уп">уп</option>
+<option value="шт">шт</option>
+<option value="набор">набор</option>
+</select>
+</div>
+</div>
+<div class="field-group">
+<label class="field-label" for="pm-caliber">Размер / навеска / фасовка</label>
+<input class="input-field" id="pm-caliber" placeholder="Например: 60–80 г • ~12–15 шт/кг" type="text"/>
+</div>
+<div class="field-group">
+<label class="field-label" for="pm-image-file">Фотография товара</label>
+<input class="input-field" accept="image/jpeg,image/png,image/webp" id="pm-image-file" type="file"/>
+<input class="input-field" id="pm-image" placeholder="images/products/product-photo.jpg" type="text"/>
+</div>
+<div class="form-grid-2">
+<div class="field-group">
+<label class="field-label" for="pm-stock">Остаток</label>
+<input class="input-field" id="pm-stock" min="0" step="0.5" required="" type="number" value="0"/>
+</div>
+<div class="field-group">
+<label class="field-label" for="pm-size-rank">Порядок отображения</label>
+<input class="input-field" id="pm-size-rank" min="1" max="10" step="1" type="number"/>
+</div>
+</div>
+<div class="field-group">
+<label class="field-label" for="pm-serving">Подсказка по размеру / порции</label>
+<input class="input-field" id="pm-serving" maxlength="100" type="text"/>
+</div>
+<div class="field-group">
+<label class="field-label" for="pm-desc">Описание</label>
+<textarea class="textarea-field" id="pm-desc" required="" rows="3"></textarea>
+</div>
+<div class="admin-inline-013">
+<label><input id="pm-trending" type="checkbox"/> Отметить как новинку</label>
+<label><input checked="" id="pm-available" type="checkbox"/> Отображать на сайте</label>
+<label><input id="pm-is-weight" type="checkbox"/> Товар продается на вес</label>
+</div>
+<button class="btn btn-red admin-inline-014" type="submit">Сохранить товар</button>
+</form>
+</div>
+</div>
+</main>
+<div aria-hidden="true" class="torn-divider">
+<svg preserveaspectratio="none" viewbox="0 0 1440 48">
+<path d="M0,26 L44,16 L96,29 L152,14 L210,27 L270,15 L334,30 L398,16 L464,26 L532,12 L600,28 L668,16 L738,29 L808,14 L878,27 L946,15 L1018,30 L1088,16 L1158,28 L1228,15 L1296,27 L1368,17 L1440,25 L1440,48 L0,48 Z" fill="#0F262B"></path>
+</svg>
+</div>
+<footer id="site-footer"></footer>
+<script src="js/api.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
