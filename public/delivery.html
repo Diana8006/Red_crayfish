@@ -85,7 +85,7 @@
 </div>
 <div class="field-group">
 <label class="field-label" for="co-phone">Телефон</label>
-<input autocomplete="tel" class="input-field" id="co-phone" inputmode="tel" maxlength="20" placeholder="+7 (999) 000-00-00" required="" type="tel"/>
+<input autocomplete="tel" class="input-field" id="co-phone" inputmode="tel" maxlength="18" placeholder="+7 (___) ___-__-__" required="" type="tel"/>
 </div>
 </div>
 <div class="field-group" id="checkout-address-group">
@@ -116,6 +116,38 @@
 </div>
 <button class="btn btn-red delivery-inline-011" type="submit">Оформить заказ →</button>
 </form>
+<div class="modal-overlay card-payment-overlay" id="card-payment-modal" aria-hidden="true">
+  <div class="modal-box card-payment-box" role="dialog" aria-modal="true" aria-labelledby="card-payment-title">
+    <button class="card-payment-close" id="card-payment-close" type="button" aria-label="Закрыть окно оплаты">×</button>
+    <div class="eyebrow">Оплата заказа</div>
+    <h2 class="section-title" id="card-payment-title">Банковская карта</h2>
+    <p class="card-payment-intro">Введите данные карты для подтверждения заказа.</p>
+    <form class="form-stack" id="card-payment-form" autocomplete="off" novalidate>
+      <div class="field-group">
+        <label class="field-label" for="demo-card-holder">Имя держателя карты</label>
+        <input class="input-field" id="demo-card-holder" type="text" maxlength="80" autocomplete="off" required />
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="demo-card-number">Номер карты</label>
+        <input class="input-field card-number-input" id="demo-card-number" type="text" inputmode="numeric" maxlength="19" placeholder="0000 0000 0000 0000" autocomplete="off" required />
+      </div>
+      <div class="form-grid-2">
+        <div class="field-group">
+          <label class="field-label" for="demo-card-expiry">Срок действия</label>
+          <input class="input-field" id="demo-card-expiry" type="text" inputmode="numeric" maxlength="5" placeholder="ММ/ГГ" autocomplete="off" required />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="demo-card-cvc">CVC/CVV</label>
+          <input class="input-field" id="demo-card-cvc" type="password" inputmode="numeric" maxlength="3" placeholder="•••" autocomplete="off" required />
+        </div>
+      </div>
+      
+      <div class="card-payment-actions">
+        <button class="btn btn-red" type="submit">Оплатить заказ</button>
+        <button class="btn btn-ghost" id="card-payment-cancel" type="button">Отмена</button>
+      </div>
+    </form>
+  </div>
 </div>
 </div>
 </div>
