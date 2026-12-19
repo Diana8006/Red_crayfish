@@ -1,0 +1,21 @@
+{
+  "name": "red-crayfish",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Веб-приложение раковарни РЕД РАКИ",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/routes/api.js && node --check src/models/database.js && node --check src/utils/auth.js && node --check src/utils/validation.js && node --check public/js/api.js && node --check public/js/script.js"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mssql": "^11.0.1",
+    "multer": "^2.0.2"
+  }
+}
